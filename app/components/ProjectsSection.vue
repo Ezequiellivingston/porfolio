@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { projects } from '~/data/portfolio'
+import { projects, featuredProjects } from '~/data/portfolio'
 
 const workProjects = computed(() => projects.filter(p => p.kind === 'trabajo'))
 const personalProjects = computed(() => projects.filter(p => p.kind === 'personal'))
@@ -14,13 +14,18 @@ const personalProjects = computed(() => projects.filter(p => p.kind === 'persona
     <div class="container">
       <SectionHeading
         id="proyectos-titulo"
-        eyebrow="Trabajo real"
+        eyebrow="Productos y experiencia"
         title="Proyectos"
-        lead="Proyectos basados en mi experiencia profesional y proyectos personales. Cada caso detalla el problema, la solución, el stack y el resultado."
+        lead="Productos digitales que diseñé, desarrollé y llevé a producción, además de plataformas construidas en equipos de trabajo. Cada caso resume el problema, la solución, el stack y el resultado."
       />
 
       <div class="projects">
         <h3 class="projects__subtitle">
+          Productos en producción
+        </h3>
+        <FeaturedProjects :projects="featuredProjects" />
+
+        <h3 class="projects__subtitle projects__subtitle--alt">
           En empresas
         </h3>
         <div class="projects__grid">
@@ -34,7 +39,7 @@ const personalProjects = computed(() => projects.filter(p => p.kind === 'persona
         </div>
 
         <h3 class="projects__subtitle projects__subtitle--alt">
-          Proyectos personales
+          Otros proyectos personales
         </h3>
         <div class="projects__grid">
           <ProjectCard

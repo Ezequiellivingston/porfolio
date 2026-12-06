@@ -2,12 +2,12 @@
 import { personal } from '~/data/portfolio'
 
 useSeoMeta({
-  title: 'Frontend Engineer',
+  title: 'Full Stack Developer',
   description:
-    'Portfolio de Pablo Livingston, Frontend Engineer especializado en React, TypeScript, Vue.js, React Native, visualización de datos y arquitectura frontend.',
-  ogTitle: 'Pablo Livingston · Frontend Engineer',
+    'Portfolio de Pablo Livingston, Full Stack Developer especializado en React, Vue.js, Nuxt, Next.js, TypeScript, Node.js y Cloudflare, con productos SaaS, marketplaces y e-commerce en producción.',
+  ogTitle: 'Pablo Livingston · Full Stack Developer',
   ogDescription:
-    'Frontend Engineer especializado en React, TypeScript, Vue.js, React Native y visualización de datos.',
+    'Full Stack Developer especializado en React, Vue.js, Nuxt, Next.js, TypeScript, Node.js y Cloudflare.',
   ogType: 'website',
 })
 
@@ -15,7 +15,7 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   'name': personal.name,
-  'jobTitle': 'Frontend Engineer',
+  'jobTitle': 'Full Stack Developer',
   'email': `mailto:${personal.email}`,
   'address': {
     '@type': 'PostalAddress',
@@ -25,11 +25,17 @@ const jsonLd = {
   'sameAs': [personal.linkedin, personal.github],
   'knowsAbout': [
     'React',
-    'TypeScript',
     'Vue.js',
-    'React Native',
+    'Nuxt',
+    'Next.js',
+    'TypeScript',
+    'Node.js',
+    'Cloudflare Workers',
+    'D1',
+    'R2',
+    'SEO',
+    'AI Integration',
     'Data Visualization',
-    'Frontend Architecture',
     'Accessibility',
   ],
 }

@@ -13,7 +13,7 @@ import { experience } from '~/data/portfolio'
         id="experiencia-titulo"
         eyebrow="Trayectoria"
         title="Experiencia profesional"
-        lead="Cuatro empresas donde construí plataformas reales con foco en frontend, data viz y experiencia de usuario."
+        lead="Cuatro empresas donde construí plataformas reales con foco en frontend, data viz y productos en producción."
       />
 
       <ol class="timeline">

@@ -13,7 +13,7 @@ export default defineNuxtConfig({
         {
           name: 'description',
           content:
-            'Portfolio de Pablo Livingston, Frontend Engineer especializado en React, TypeScript, Vue.js, React Native, visualización de datos y arquitectura frontend.',
+            'Portfolio de Pablo Livingston, Full Stack Developer especializado en React, Vue.js, Nuxt, Next.js, TypeScript, Node.js y Cloudflare, con productos SaaS, marketplaces y e-commerce en producción.',
         },
         { name: 'theme-color', content: '#4f46e5' },
         { name: 'color-scheme', content: 'light dark' },
@@ -21,12 +21,12 @@ export default defineNuxtConfig({
         { property: 'og:site_name', content: 'Pablo Livingston' },
         {
           property: 'og:title',
-          content: 'Pablo Livingston · Frontend Engineer',
+          content: 'Pablo Livingston · Full Stack Developer',
         },
         {
           property: 'og:description',
           content:
-            'Frontend Engineer especializado en React, TypeScript, Vue.js, React Native y visualización de datos.',
+            'Full Stack Developer especializado en React, Vue.js, Nuxt, Next.js, TypeScript, Node.js y Cloudflare.',
         },
         { name: 'twitter:card', content: 'summary' },
       ],

@@ -8,7 +8,7 @@ const year = new Date().getFullYear()
   <footer class="footer">
     <div class="container footer__inner">
       <p class="footer__name mono">
-        © {{ year }} {{ personal.shortName }} · Frontend Engineer
+        © {{ year }} {{ personal.shortName }} · {{ personal.role }}
       </p>
 
       <nav

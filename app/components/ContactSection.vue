@@ -20,8 +20,8 @@ import { personal } from '~/data/portfolio'
           ¿Tenés un proyecto en mente?
         </h2>
         <p class="contact__lead">
-          Estoy abierto a oportunidades como Frontend Engineer, colaboraciones y
-          consultas técnicas. Respondo rápido por mail o LinkedIn.
+          Estoy abierto a oportunidades como Full Stack Developer, colaboraciones
+          y consultas técnicas. Respondo rápido por mail o LinkedIn.
         </p>
 
         <div class="contact__actions">

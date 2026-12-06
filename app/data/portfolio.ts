@@ -25,6 +25,21 @@ export interface Project {
   result: string[]
 }
 
+export interface FeaturedProject {
+  title: string
+  category: string
+  year: string
+  role: string
+  url: string
+  image: string
+  imageAlt: string
+  accent: string
+  tagline: string
+  description: string
+  highlights: string[]
+  stack: string[]
+}
+
 export interface SkillGroup {
   title: string
   skills: string[]
@@ -33,9 +48,9 @@ export interface SkillGroup {
 export const personal = {
   name: 'Pablo Ezequiel Livingston',
   shortName: 'Pablo Livingston',
-  role: 'Frontend Engineer',
+  role: 'Full Stack Developer',
   tagline:
-    'Construyo aplicaciones web empresariales, dashboards y visualización de datos en tiempo real con React, Vue.js, TypeScript y React Native.',
+    'Diseño y desarrollo productos digitales completos —SaaS, marketplaces y e-commerce— con React, Vue.js, Nuxt, Next.js, TypeScript y Node.js, desplegados en Cloudflare.',
   location: 'Buenos Aires, Argentina',
   email: 'pabloezelivingston@gmail.com',
   linkedin: 'https://www.linkedin.com/in/pablo-ezequiel-livingston',
@@ -100,6 +115,97 @@ export const experience: Experience[] = [
       'Gestión de estado complejo mediante Vuex/Context API e interacción con bases de datos relacionales (SQL Server).',
     ],
     stack: ['Vue.js', 'React', 'Vuex', 'Context API', 'WebSockets', 'SQL Server'],
+  },
+]
+
+export const featuredProjects: FeaturedProject[] = [
+  {
+    title: 'InviteMe',
+    category: 'SaaS · Invitaciones digitales',
+    year: 'En producción',
+    role: 'Diseño, desarrollo Full Stack y puesta en producción',
+    url: 'https://inviteme.com.ar/',
+    image: '/projects/inviteme.png',
+    imageAlt:
+      'Página de inicio de InviteMe con invitaciones digitales para bodas, 15 años y cumpleaños.',
+    accent: '#9d174d',
+    tagline:
+      'Invitaciones para eventos con RSVP y gestión de invitados en tiempo real.',
+    description:
+      'Organizar un evento suele terminar en mensajes dispersos, planillas manuales y confirmaciones perdidas. InviteMe centraliza todo en una invitación digital interactiva que se comparte por WhatsApp y permite saber quién asiste desde un panel.',
+    highlights: [
+      'Invitaciones editables con plantillas, fotos, música, cuenta regresiva, ubicación y código QR.',
+      'RSVP con link individual por invitado y panel con confirmados, pendientes y ausentes en tiempo real.',
+      'Automatizaciones e IA para generar contenido personalizado y páginas por tipo de evento para SEO.',
+      'Nuxt con API propia, medios en Cloudflare R2 y checkout con Mercado Pago y PayPal.',
+    ],
+    stack: ['Nuxt', 'Vue 3', 'Cloudflare', 'R2', 'Mercado Pago', 'PayPal', 'REST'],
+  },
+  {
+    title: 'TopDeTops',
+    category: 'Contenido · SEO y afiliados',
+    year: 'En producción',
+    role: 'Desarrollo Full Stack, contenido y puesta en producción',
+    url: 'https://topdetops.com.ar/',
+    image: '/projects/topdetops.png',
+    imageAlt:
+      'Página de inicio de TopDeTops con rankings y comparativas de productos en Argentina.',
+    accent: '#0f5c4d',
+    tagline:
+      'Portal editorial de rankings y comparativas para comprar con criterio.',
+    description:
+      'Comparar productos en Argentina suele depender de información dispersa y reseñas poco transparentes. TopDeTops publica rankings, guías y fichas con datos verificables, separa hechos de opinión y explicita su metodología y sus enlaces de afiliado.',
+    highlights: [
+      'Catálogo de categorías, rankings, guías y fichas de producto con precios y especificaciones verificables.',
+      'Redirección de enlaces de afiliado, metodología editorial y aviso de afiliación transparentes.',
+      'Borradores editoriales asistidos por IA a partir de datos verificables, con revisión antes de publicar.',
+      'Nuxt sobre Cloudflare Workers con búsqueda con sugerencias y endpoints propios.',
+    ],
+    stack: ['Nuxt', 'Vue 3', 'Cloudflare Workers', 'REST', 'SEO', 'IA'],
+  },
+  {
+    title: 'Crea en Papel',
+    category: 'E-commerce · Papelería creativa',
+    year: 'En producción',
+    role: 'Desarrollo Full Stack y puesta en producción',
+    url: 'https://creaenpapel.com.ar/',
+    image: '/projects/creaenpapel.png',
+    imageAlt:
+      'Página de inicio de Crea en Papel con kits de papelería, plantillas Canva y PDFs imprimibles.',
+    accent: '#db2777',
+    tagline:
+      'Tienda de papelería, kits y plantillas imprimibles con suscripción.',
+    description:
+      'Vender papelería creativa mezcla productos físicos, archivos digitales y entregas con tiempos distintos. Crea en Papel unifica el catálogo, el carrito y el checkout, y suma una suscripción y un panel para administrar pedidos, clientes y envíos.',
+    highlights: [
+      'Catálogo mixto: productos físicos, plantillas Canva y PDFs imprimibles de descarga inmediata.',
+      'Carrito persistente y checkout por Mercado Pago o transferencia, con envío por Correo Argentino.',
+      'Suscripción Club Crea en Papel y panel de administración de catálogo, pedidos, clientes y suscripciones.',
+      'SPA Nuxt + Tailwind consumiendo una API propia para productos, configuración y club.',
+    ],
+    stack: ['Nuxt', 'Vue 3', 'Tailwind CSS', 'Cloudflare', 'REST', 'Mercado Pago'],
+  },
+  {
+    title: 'Vivenda',
+    category: 'Marketplace · Inmobiliario',
+    year: 'En producción',
+    role: 'Desarrollo Full Stack y puesta en producción',
+    url: 'https://vivenda.com.ar/',
+    image: '/projects/vivenda.png',
+    imageAlt:
+      'Página de inicio de Vivenda con búsqueda de propiedades y publicación gratis.',
+    accent: '#047857',
+    tagline:
+      'Marketplace inmobiliario que conecta propietarios y compradores sin intermediarios obligatorios.',
+    description:
+      'Publicar una propiedad sin inmobiliaria suele implicar costos fijos y poca visibilidad. Vivenda permite publicar gratis, pagar comisión solo al concretar la venta y recibir consultas directamente por WhatsApp, teléfono o email, con búsqueda por zona y mapa.',
+    highlights: [
+      'Búsqueda por operación, tipo, ubicación, precio y ambientes, con vista de lista y mapa.',
+      'Fichas con galería, ubicación en MapLibre/OpenStreetMap y contacto directo por WhatsApp, teléfono o email.',
+      'Publicación gratis con planes, pausa o retiro de avisos y comisión solo al cerrar la operación.',
+      'Nuxt sobre Cloudflare Workers con API propia de propiedades, zonas y autenticación.',
+    ],
+    stack: ['Nuxt', 'Vue 3', 'Cloudflare Workers', 'REST', 'MapLibre', 'OpenStreetMap', 'Mercado Pago'],
   },
 ]
 
@@ -207,11 +313,19 @@ export const projects: Project[] = [
 export const skillGroups: SkillGroup[] = [
   {
     title: 'Core & Frameworks',
-    skills: ['React', 'TypeScript', 'JavaScript (ES6+)', 'Vue.js (Vue 2/3)', 'Vuex / Pinia', 'HTML5', 'CSS3 / Sass'],
+    skills: ['React', 'Next.js', 'TypeScript', 'JavaScript (ES6+)', 'Vue.js (Vue 2/3)', 'Nuxt', 'Vuex / Pinia', 'HTML5', 'CSS3 / Sass'],
+  },
+  {
+    title: 'Backend & Cloud',
+    skills: ['Node.js', 'APIs REST', 'Cloudflare Workers', 'D1', 'R2', 'Autenticación', 'Integración de IA'],
   },
   {
     title: 'Data Viz & Dashboards',
     skills: ['Visualización de datos', 'Chart.js', 'Recharts', 'ECharts', 'Métricas e indicadores BI', 'WebSockets (Real-time)'],
+  },
+  {
+    title: 'SEO & Performance',
+    skills: ['SEO técnico', 'Rendimiento web', 'Core Web Vitals', 'Analytics', 'Datos estructurados'],
   },
   {
     title: 'Mobile & UI/UX',
@@ -228,6 +342,7 @@ export const skillGroups: SkillGroup[] = [
 ]
 
 export const metrics = [
+  { value: '4', label: 'productos digitales en producción' },
   { value: '20+', label: 'funcionalidades y componentes web' },
   { value: '10+', label: 'integraciones de APIs REST' },
   { value: '15+', label: 'funcionalidades de data viz' },

@@ -26,8 +26,8 @@ import { personal, socials, metrics } from '~/data/portfolio'
           class="hero__role"
         >
           {{ personal.role }} especializado en
-          <strong>React, TypeScript, Vue.js, React Native</strong> y arquitectura
-          frontend escalable.
+          <strong>React, Vue.js, Nuxt, Next.js y TypeScript</strong>, con backend
+          en Node.js y despliegue en Cloudflare.
         </p>
 
         <p
